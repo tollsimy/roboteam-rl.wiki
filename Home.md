@@ -9,8 +9,40 @@ Going of the following information as provided by: https://spinningup.openai.com
 We have to look at Q-learning or a policy optimization algorithm.
 After our initial discussion with Gwen, he noted that Q-learning is unsuitable for this application (unclear why tbh)
 
+some defintions:
+
+[**Policy**](https://spinningup.openai.com/en/latest/spinningup/rl_intro.html#action-spaces)
+
+A policy is a rule used by an agent to decide what actions to take. It can be deterministic, in which case it is usually denoted by \mu:
+
+a_t = \mu(s_t),
+
+or it may be stochastic, in which case it is usually denoted by \pi:
+
+a_t \sim \pi(\cdot | s_t).
+
+Because the policy is essentially the agent’s brain, it’s not uncommon to substitute the word “policy” for “agent”, eg saying “The policy is trying to maximize reward.”
+
+In deep RL, we deal with parameterized policies: policies whose outputs are computable functions that depend on a set of parameters (eg the weights and biases of a neural network) which we can adjust to change the behavior via some optimization algorithm.
+
+We often denote the parameters of such a policy by \theta or \phi, and then write this as a subscript on the policy symbol to highlight the connection:
+
+a_t &= \mu_{\theta}(s_t) \\ a_t &\sim \pi_{\theta}(\cdot | s_t).
+
+
+
+[**Action Space**](https://spinningup.openai.com/en/latest/spinningup/rl_intro.html#action-spaces)
+
+Different environments allow different kinds of actions. The set of all valid actions in a given environment is often called the action space. Some environments, like Atari and Go, have discrete action spaces, where only a finite number of moves are available to the agent. Other environments, like where the agent controls a robot in a physical world, have continuous action spaces. In continuous spaces, actions are real-valued vectors.
+
+This distinction has some quite-profound consequences for methods in deep RL. Some families of algorithms can only be directly applied in one case, and would have to be substantially reworked for the other.
+
 Initial paper run: 
-The paper [https://link.springer.com/chapter/10.1007/978-3-030-27544-0_7#ref-CR10](Learning skills for small size league robocup) approaches a similair probelem with the use of Deep Deterministic Policy Gradient (DDPG) algorithm to train our skills. Mainly for the following properties: it is an actor critic, policy gradient algorithm that has been shown to work for continuous action spaces in complex control tasks.
+
+The paper [Learning Skills for Small Size League RoboCup](https://link.springer.com/chapter/10.1007/978-3-030-27544-0_7#ref-CR10) approaches a similair probelem with the use of Deep Deterministic Policy Gradient (DDPG) algorithm to train our skills. Mainly for the following properties: it is an actor critic, policy gradient algorithm that has been shown to work for continuous action spaces in complex control tasks.
+
+definitions:
+
 
 
 
