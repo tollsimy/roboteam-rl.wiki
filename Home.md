@@ -37,6 +37,8 @@ Different environments allow different kinds of actions. The set of all valid ac
 
 This distinction has some quite-profound consequences for methods in deep RL. Some families of algorithms can only be directly applied in one case, and would have to be substantially reworked for the other.
 
+
+
 Initial paper run: 
 
 The paper [Learning Skills for Small Size League RoboCup](https://link.springer.com/chapter/10.1007/978-3-030-27544-0_7#ref-CR10) approaches a similair probelem with the use of Deep Deterministic Policy Gradient (DDPG) algorithm to train our skills. Mainly for the following properties: it is an actor critic, policy gradient algorithm that has been shown to work for continuous action spaces in complex control tasks.
