@@ -8,6 +8,7 @@ Going of the following information as provided by: https://spinningup.openai.com
 
 We have to look at Q-learning or a policy optimization algorithm.
 After our initial discussion with Gwen, he noted that Q-learning is unsuitable for this application (unclear why tbh)
+*Note the "Learning Skills for Small Size League RoboCup" makes mention of using a network similair to a deep Q-network and uses a critic network to avaluate the player network by means of a Q-value estimation of the state-action input. 
 
 some defintions:
 
@@ -43,8 +44,8 @@ Initial paper run:
 
 The paper [Learning Skills for Small Size League RoboCup](https://link.springer.com/chapter/10.1007/978-3-030-27544-0_7#ref-CR10) approaches a similair probelem with the use of Deep Deterministic Policy Gradient (DDPG) algorithm to train our skills. Mainly for the following properties: it is an actor critic, policy gradient algorithm that has been shown to work for continuous action spaces in complex control tasks.
 
-definitions:
-
+*note: DDPG & PPO is apparently commonly applied to continues action spaces [sourcey - linkedin artical](https://www.linkedin.com/advice/1/how-do-you-handle-continuous-discrete-action-spaces)
+and DDPG is mix between Q-learning and policy optimization. 
 
 
 
