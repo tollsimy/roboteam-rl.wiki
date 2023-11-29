@@ -16,7 +16,7 @@ We have to look at Q-learning or a policy optimization algorithm.
 After our initial discussion with Gwen, he noted that Q-learning is unsuitable for this application. The reason behind this is what is stated in previous paragraph.
 *Note the "Learning Skills for Small Size League RoboCup" makes mention of using a network similar to a deep Q-network and uses a critic network to evaluate the player network by means of a Q-value estimation of the state-action input.
 
-some definitions:
+## some definitions:
 
 [**Policy**](https://spinningup.openai.com/en/latest/spinningup/rl_intro.html#action-spaces)
 
