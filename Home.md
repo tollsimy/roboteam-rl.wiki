@@ -49,5 +49,15 @@ and DDPG is mix between Q-learning and policy optimization.
 Hmmmmmm ddpg policy side does learn a deterministic policy?! meaning a rigid action output relation apparently?! hmmmmm is this totaly applicable? probably just an assumption to make the problem workable? sources: [deterministic policy](https://www.baeldung.com/cs/rl-deterministic-vs-stochastic-policies), [DDPG](https://spinningup.openai.com/en/latest/algorithms/ddpg.html#background)
 
 
+Lecture: 
+Soft Actor-Critic & Twin Delayed DDPG is now the state of the art when i comes to deep learning reinforcement, both are applicable to model free problems.
+(both have githubs for pytorch)
+[SAC:](https://arxiv.org/pdf/1801.01290.pdf)
+
+"In this paper, we propose soft actor-critic, an off-policy actor-critic deep RL algorithm based on the maximum entropy reinforcement learning framework. In this framework, the actor aims to maximize expected reward while also maximizing entropy. That is, to succeed at the task while acting as randomly as possible. "
+
+
+
+
 
 
