@@ -3,7 +3,7 @@ Going of the following information as provided by: https://spinningup.openai.com
 ![OpenAI algorithm overview](https://spinningup.openai.com/en/latest/_images/rl_algorithms_9_15.svg)
 
 DDPG, TD3 and SAC falls under the Actor Critic RL approach, since they combine value-based and policy-based approach (using two NNs to create this combination).
-This graph can also be useful to show between approaches:
+This graph can also be useful to show distinction between approaches:
 ![photo_2023-11-29_15-14-50](https://github.com/tollsimy/roboteam-rl/assets/94357442/30b392ed-03df-4d2a-98ba-d0f1d9dcf2a2)
 
 According to our project and scope we can state that the best way to approach the problem is using a model-free represenation, meaning the robot learns the environment and is not provided with an environmental model description the results of actions.
