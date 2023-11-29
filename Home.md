@@ -10,11 +10,12 @@ According to our project and scope we can state that the best way to approach th
 For example, taking action a results in b, note that in this application is this is dynamic and there for not feasible as the environment can not be deterministic in the sense of action a, always results in b.
 This is because our environment is too complex to model and constantly changing, making it difficult to process it. Input space and action space are continuous.
 
+To confirm this:
 We have to look at Q-learning or a policy optimization algorithm.
-After our initial discussion with Gwen, he noted that Q-learning is unsuitable for this application (unclear why tbh)
-*Note the "Learning Skills for Small Size League RoboCup" makes mention of using a network similair to a deep Q-network and uses a critic network to avaluate the player network by means of a Q-value estimation of the state-action input. 
+After our initial discussion with Gwen, he noted that Q-learning is unsuitable for this application. The reason behind this is what is stated in previous paragraph.
+*Note the "Learning Skills for Small Size League RoboCup" makes mention of using a network similar to a deep Q-network and uses a critic network to evaluate the player network by means of a Q-value estimation of the state-action input.
 
-some defintions:
+some definitions:
 
 [**Policy**](https://spinningup.openai.com/en/latest/spinningup/rl_intro.html#action-spaces)
 
