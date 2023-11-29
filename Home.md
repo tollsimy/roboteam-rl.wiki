@@ -1,10 +1,14 @@
 Home page
-Starting assumtions:
-The application is model free, meaning the robot learns the environment and is not provided with an environmental model description the results of actions. 
-For example, taking action a results in b, note that in this application is this is dynamic and there for not feasible as the environment can not be deterministic in the sense of action a, always results in b. 
-
 Going of the following information as provided by: https://spinningup.openai.com/en/latest/_images/rl_algorithms_9_15.svg
 ![OpenAI algorithm overview](https://spinningup.openai.com/en/latest/_images/rl_algorithms_9_15.svg)
+
+DDPG, TD3 and SAC falls under the Actor Critic RL approach, since they combine value-based and policy-based approach (using two NNs to create this combination).
+This graph can also be useful to show between approaches:
+![photo_2023-11-29_15-14-50](https://github.com/tollsimy/roboteam-rl/assets/94357442/30b392ed-03df-4d2a-98ba-d0f1d9dcf2a2)
+
+According to our project and scope we can state that the best way to approach the problem is using a model-free represenation, meaning the robot learns the environment and is not provided with an environmental model description the results of actions.
+For example, taking action a results in b, note that in this application is this is dynamic and there for not feasible as the environment can not be deterministic in the sense of action a, always results in b.
+This is because our environment is too complex to model and constantly changing, making it difficult to process it. Input space and action space are continuous.
 
 We have to look at Q-learning or a policy optimization algorithm.
 After our initial discussion with Gwen, he noted that Q-learning is unsuitable for this application (unclear why tbh)
