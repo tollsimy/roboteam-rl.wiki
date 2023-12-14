@@ -1,0 +1,24 @@
+Agent architecture
+initial thoughts on Agent architecture
+
+to following planning was presented in the proposal: 
+
+ * Implement the selected DRL algorithms and identifying the reward function while successfully mapping the state and agent space representations.
+
+* Validation of the resulting models on dynamic/random obstacles/challenges,and compare there perform aces
+
+* Iterative hyper-parameter tuning for the reward function in order to achieve the correct behaviour and possibly good performances.
+
+* Comparing the performance of the goalkeeper agent to the existing baseline algorithm on different scenarios and performance evaluation in a simulated match against current SSL champion team algorithm using the identified target metrics.
+
+* Iterative hyper-parameter tuning for the reward function in order to achieve the correct behaviour and possibly good performance1.
+
+this section should also answer the following research question: (maybe)
+
+* What specific aspects of goalkeeper performance are effective cost/reward functions for reinforcement learning? 
+
+* How can the model of the trained goalkeeper be validated?
+
+* Between SAC, T3D which algorithm yield the best results, with the same resources and comparable neural-network size? 
+
+
