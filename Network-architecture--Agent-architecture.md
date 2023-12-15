@@ -29,5 +29,16 @@ Ant-v3 (Ant.).
 
 ![hyperparameters RLx2](https://github.com/tollsimy/roboteam-rl/assets/148856216/7a582fe9-1760-4e5a-b774-d200e5a267ab)
 
-Perhaps relevant for the revelation of these values, 
+Perhaps relevant for the revelation of these values the MuJoCo environments have the following state and action spaces: https://gymnasium.farama.org/environments/mujoco/
+
+* HalfCheetah-v3 (Hal.): state - 17, action - 6
+* Hopper-v3 (Hop.): state - 11, action - 3
+* Walker2d-v3 (Wal.): state - 17, action - 6
+* Ant-v3 (Ant.): state - 27, action - 8
+
+To note the definitions of these elements are detailed and low level, actions are torque on motor 1 for example and for the state/observations its "z-coordinate of the torso (centre)" for example.
+
+this ethos applied to our problem description of state and action space could look as follows:
+
+
 
