@@ -24,4 +24,9 @@ this section should also answer the following research question: (maybe)
 
 For the architecture of the agent the following elements where found. architecture: algorithms reviewed are T3D and SAC, and stuff we are looking for is network setup (hyper parameters), buffer implementation, and other relevant information on the setup of the agent for the rsoccer challenges. 
 
-RLx2 shows the following:
+RLx2 shows the following hyperparameters for four MuJoCo environments: HalfCheetah-v3 (Hal.), Hopper-v3 (Hop.), Walker2d-v3 (Wal.), and
+Ant-v3 (Ant.).
+
+![hyperparameters RLx2](https://github.com/tollsimy/roboteam-rl/assets/148856216/7a582fe9-1760-4e5a-b774-d200e5a267ab)
+
+
