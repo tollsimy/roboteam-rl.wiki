@@ -29,4 +29,5 @@ Ant-v3 (Ant.).
 
 ![hyperparameters RLx2](https://github.com/tollsimy/roboteam-rl/assets/148856216/7a582fe9-1760-4e5a-b774-d200e5a267ab)
 
+Perhaps relevant for the revelation of these values, 
 
