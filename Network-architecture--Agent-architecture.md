@@ -22,3 +22,6 @@ this section should also answer the following research question: (maybe)
 * Between SAC, T3D which algorithm yield the best results, with the same resources and comparable neural-network size? 
 
 
+For the architecture of the agent the following elements where found. architecture: algorithms reviewed are T3D and SAC, and stuff we are looking for is network setup (hyper parameters), buffer implementation, and other relevant information on the setup of the agent for the rsoccer challenges. 
+
+RLx2 shows the following:
