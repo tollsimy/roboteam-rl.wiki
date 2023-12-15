@@ -38,7 +38,18 @@ Perhaps relevant for the revelation of these values the MuJoCo environments have
 
 To note the definitions of these elements are detailed and low level, actions are torque on motor 1 for example and for the state/observations its "z-coordinate of the torso (centre)" for example.
 
-this ethos applied to our problem description of state and action space could look as follows:
+The Rsoccer paper defines their state space / observations as follows:
+"Due to the differences of the leagues mentioned in Section 1, we propose a complete soccer game environment based on Latin American Robotics Competition
+competition for the VSSS and simple skills learning environments for the SSL. A state is defined as the complete set of data returned by the simulator after a performed action and an observation as a subset or transformation of this state. On the following proposed environments, we described the state by positions (x, y), angles (θ), and velocity (vx, vy, vθ) of each object (ball, teammate, and opponent) in reference to the field center. On the SSL environments there is an additional Infrared sensor (IR) signal of each robot, indicating if the ball is in contact with the kicking device."
 
+For our environment we could copy the Rsoccer state setup in a minimal fashion, for the action state definition:
 
+* torque on motor 1
+* torque on motor 2
+* torque on motor 3
+* torque on motor 4
+* activate kicker solenoid
+
+this would results in the following state and action space dimensions: **state - 12 (+ 6*amount of addition robots besides agent and ball), action - 5**.
+This would mean that the dimensions are not that different from the test environments used in RLx2 paper (depending on number of additional robots).
 
