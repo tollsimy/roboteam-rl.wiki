@@ -21,7 +21,7 @@ this section should also answer the following research question: (maybe)
 
 * Between SAC, T3D which algorithm yield the best results, with the same resources and comparable neural-network size? 
 
-# Hyper parameters
+# Hyper parameters RLx2 paper 
 
 For the architecture of the agent the following elements where found. architecture: algorithms reviewed are T3D and SAC, and stuff we are looking for is network setup (hyper parameters), buffer implementation, and other relevant information on the setup of the agent for the rsoccer challenges. 
 
@@ -55,5 +55,17 @@ For our environment we could copy the Rsoccer state setup in a minimal fashion, 
 this would results in the following state and action space dimensions: **state - 12 (+ 6*amount of addition robots besides agent and ball), action - 5**.
 This would mean that the dimensions are not that different from the test environments used in RLx2 paper (depending on number of additional robots).
 
+## Hyper parameters stable baseline sac & TD3
+
 # reward function 
+https://www.linkedin.com/advice/0/what-best-practices-designing-reward-functions
+## exploration vs exploitation
+"a reward function that gives a positive reward for reaching a goal state, but also a small penalty for each step taken, can motivate the agent to find the shortest path to the goal, while also exploring other possible paths."
+
+## avoid sparse & delayed rewards
+"Sparse rewards mean that the agent only receives feedback after completing a long sequence of actions, such as reaching the end of a maze.Delayed rewards mean that the agent receives feedback after a time lag, such as learning from a human teacher. Sparse and delayed rewards can make it hard for the agent to associate its actions with the outcomes, and to learn from trial and error. A good reward function should provide frequent and immediate rewards, or use techniques such as shaping, curriculum learning, or hindsight experience replay, to guide the agent's learning." 
+
+## align rewards with objectives
+"Sometimes, the reward function may not capture the true intention of the task, or may induce unwanted side effects or behaviors.....A good reward function should reflect the true purpose and constraints of the task, and avoid rewarding or punishing irrelevant or harmful actions."
+
 
