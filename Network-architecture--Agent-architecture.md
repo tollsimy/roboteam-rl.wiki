@@ -63,8 +63,17 @@ outline of a good reward function according to article
 ## exploration vs exploitation
 "a reward function that gives a positive reward for reaching a goal state, but also a small penalty for each step taken, can motivate the agent to find the shortest path to the goal, while also exploring other possible paths."
 
+
+
 ## avoid sparse & delayed rewards
 "Sparse rewards mean that the agent only receives feedback after completing a long sequence of actions, such as reaching the end of a maze.Delayed rewards mean that the agent receives feedback after a time lag, such as learning from a human teacher. Sparse and delayed rewards can make it hard for the agent to associate its actions with the outcomes, and to learn from trial and error. A good reward function should provide frequent and immediate rewards, or use techniques such as shaping, curriculum learning, or hindsight experience replay, to guide the agent's learning." 
+
+Reward Shaping could fall under this: https://gibberblot.github.io/rl-notes/single-agent/reward-shaping.html
+"Reward shaping: If rewards are sparse, we can modify/augment our reward function to reward behaviour that we think moves us closer to the solution."
+"What is reward shaping? The basic idea is to give small intermediate rewards to the algorithm that help it converge more quickly." 
+
+
+
 
 ## align rewards with objectives
 "Sometimes, the reward function may not capture the true intention of the task, or may induce unwanted side effects or behaviors.....A good reward function should reflect the true purpose and constraints of the task, and avoid rewarding or punishing irrelevant or harmful actions."
@@ -72,3 +81,7 @@ outline of a good reward function according to article
 ##use domain knowledge and human feedback
 "Domain knowledge means using prior information or assumptions about the environment, the agent, or the task, to simplify or improve the reward function." 
 "Human feedback means using direct or indirect signals from a human teacher, evaluator, or partner, to modify or supplement the reward function. "
+
+
+## Reward definitions for the skills, based on previous papers 
+Note might be interesting to define the reward continuously 
