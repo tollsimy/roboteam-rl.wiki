@@ -59,6 +59,7 @@ This would mean that the dimensions are not that different from the test environ
 
 # reward function 
 https://www.linkedin.com/advice/0/what-best-practices-designing-reward-functions
+outline of a good reward function according to article 
 ## exploration vs exploitation
 "a reward function that gives a positive reward for reaching a goal state, but also a small penalty for each step taken, can motivate the agent to find the shortest path to the goal, while also exploring other possible paths."
 
@@ -68,4 +69,6 @@ https://www.linkedin.com/advice/0/what-best-practices-designing-reward-functions
 ## align rewards with objectives
 "Sometimes, the reward function may not capture the true intention of the task, or may induce unwanted side effects or behaviors.....A good reward function should reflect the true purpose and constraints of the task, and avoid rewarding or punishing irrelevant or harmful actions."
 
-
+##use domain knowledge and human feedback
+"Domain knowledge means using prior information or assumptions about the environment, the agent, or the task, to simplify or improve the reward function." 
+"Human feedback means using direct or indirect signals from a human teacher, evaluator, or partner, to modify or supplement the reward function. "
