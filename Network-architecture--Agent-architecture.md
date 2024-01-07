@@ -110,3 +110,5 @@ Reward Shaping could fall under this: https://gibberblot.github.io/rl-notes/sing
 
 ## Reward definitions for the skills, based on previous papers 
 Note might be interesting to define the reward continuously 
+
+*Rsoccer sim runs the reward calculation per step, as defined in the base environment* 
