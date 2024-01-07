@@ -57,17 +57,19 @@ This would mean that the dimensions are not that different from the test environ
 
 for "go to ball" the state variable can be formulated as follows:
 
-S(X<sub>b</sub> , Y<sub>b</sub> , V<sub>xb</sub> , V<sub>yb</sub> , X<sub>r</sub> , Y<sub>r</sub> , V<sub>xr</sub> , V<sub>yr</sub> , $\theta$<sub>r-b</sub>, D<sub>r-b</sub>)
+S(X<sub>b</sub> , Y<sub>b</sub> , V<sub>xb</sub> , V<sub>yb</sub> , $\omega$<sub>b</sub> , X<sub>r</sub> , Y<sub>r</sub> , V<sub>xr</sub> , V<sub>yr</sub> , $\omega$<sub>r</sub> , $\theta$<sub>r-b</sub>, D<sub>r-b</sub>)
 
 where: \
 X<sub>b</sub> : as the x location of the ball \
 Y<sub>b</sub> : as the y location of the ball \
 V<sub>xb</sub> : as the speed of the ball in x direction \
 V<sub>yb</sub> : as the speed of the ball in y direction \
+$\omega$<sub>b</sub> : orientation of the ball \
 X<sub>r</sub> : as the x location of the robot\
 Y<sub>r</sub> : as the y location of the robot\
 V<sub>xr</sub> : as the speed of the robot in x direction  \
 V<sub>yr</sub> : as the speed of the robot in y direction \
+$\omega$<sub>b</sub> : orientation of the robot\
 $\theta$<sub>r-b</sub> : as the angle between the direction of the robot and the ball \
 D<sub>r-b</sub> : as the distance from the robot to the ball \
 
