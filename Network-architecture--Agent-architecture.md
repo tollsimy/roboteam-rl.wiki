@@ -71,7 +71,10 @@ V<sub>xr</sub> : as the speed of the robot in x direction  \
 V<sub>yr</sub> : as the speed of the robot in y direction \
 $\omega$<sub>b</sub> : orientation of the robot\
 $\theta$<sub>r-b</sub> : as the angle between the direction of the robot and the ball \
-D<sub>r-b</sub> : as the distance from the robot to the ball \
+D<sub>r-b</sub> : as the distance from the robot to the ball 
+
+this makes 12 state variables.
+
 
 
 
