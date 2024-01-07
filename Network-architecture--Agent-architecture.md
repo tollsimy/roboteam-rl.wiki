@@ -80,6 +80,8 @@ this makes 12 state variables.
 
 ## Hyper parameters stable baseline sac & TD3
 
+unclear what their parameters are 
+
 # reward function 
 https://www.linkedin.com/advice/0/what-best-practices-designing-reward-functions
 outline of a good reward function according to article 
